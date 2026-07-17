@@ -24,15 +24,37 @@ This is a complete **Full Stack E-commerce Web Application** built using the MER
 - **Protected Routes** for Users and Admins
 - **Order History** and Detailed Order View
 - **Clean and Scalable Folder Structure**
+- **RESTful API Development & Testing using Postman**
+
+
+
+
 
 ## 🖥️ Tech Stack
 
-- **Frontend:** React JS, React Router, Axios, Bootstrap/Tailwind CSS
-- **Backend:** Node.js, Express.js, MongoDB (with Mongoose)
+- **Frontend:** React JS, React Router, Axios, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB Atlas with Mongoose
 - **Authentication:** JSON Web Tokens (JWT)
 - **Payment Integration:** Stripe API
 - **State Management:** React Context API
+- **API Testing:** Postman
 - **Deployment Ready:** Environment variables (`.env`), modular folder structure
+- **Deployment:** Vercel (Frontend & Admin), Render (Backend)
+
+
+## 📬 API Development & Testing
+
+The backend REST APIs were developed using Express.js and thoroughly tested using **Postman** before frontend integration.
+
+The tested APIs include:
+
+- User Authentication
+- Product Management
+- Cart Operations
+- Order Management
+- Payment Processing
+- Admin Operations
 
 ## 🔐 Credentials for authentication (for testing)
 
@@ -67,7 +89,7 @@ Before starting, make sure the following tools are installed:
 
 ```bash
 git clone https://github.com/noushinfatema/Ecommerce-website
-cd forever-shopping
+cd Ecommerce-website
 ```
 
 ### 📦 Step 2: Setup Backend
@@ -181,9 +203,12 @@ forever-shopping/
 
 ## 🔗 Live link
 
-[Click here](https://forever-ecommerce-website-nine.vercel.app/)
+**Frontend:**      [Click here](https://forever-ecommerce-website-nine.vercel.app/)
 
-[Click here](https://forever-ecommerce-website-c5gl.vercel.app/)
+**Admin Panel:**   [Click here](https://forever-ecommerce-website-c5gl.vercel.app/)
+
+
+- **Backend API:** [Click here](https://ecommerce-website-mjcd.onrender.com/)
 
 ## 📄 License
 

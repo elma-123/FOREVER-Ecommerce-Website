@@ -9,6 +9,7 @@ This is a complete **Full Stack E-commerce Web Application** built using the MER
 - **🛡️ Implement user authentication and authorization** using JSON Web Tokens (JWT) for secure login and route protection.
 - **🛒 Design a dynamic cart and checkout system** that supports both Cash on Delivery (COD) and Stripe payment processing.
 - **🗃️ Manage product and order data** efficiently using MongoDB and Mongoose for database operations.
+- **☁️ Store and manage product images securely using Cloudinary.**
 - **💼 Include an Admin Dashboard** for managing products, users, and orders with real-time updates.
 - **💳 Integrate Stripe API** to securely handle online payments and transaction management.
 - **📦 Enable order tracking, history, and user account management** for a full-fledged e-commerce experience.
@@ -25,6 +26,7 @@ This is a complete **Full Stack E-commerce Web Application** built using the MER
 - **Order History** and Detailed Order View
 - **Clean and Scalable Folder Structure**
 - **RESTful API Development & Testing using Postman**
+- **Product Image Upload using Cloudinary**
 
 
 
@@ -37,6 +39,7 @@ This is a complete **Full Stack E-commerce Web Application** built using the MER
 - **Database:** MongoDB Atlas with Mongoose
 - **Authentication:** JSON Web Tokens (JWT)
 - **Payment Integration:** Stripe API
+- **Cloud Storage:** Cloudinary
 - **State Management:** React Context API
 - **API Testing:** Postman
 - **Deployment Ready:** Environment variables (`.env`), modular folder structure
